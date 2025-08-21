@@ -6,13 +6,14 @@ using System;
 public class Item : MonoBehaviour, IMoveable
 {
     [SerializeField] private SpriteRenderer _spriteRenderer;
-    [SerializeField] private string _name = "Good";
+    [SerializeField] private string _name = "Item";
 
     private Vector3 _offset;
     private ItemsMover _mover;
     private BoxCollider2D _collider;
     private Camera _camera;
     private Vector3 _currentShelfPosition;
+    private bool _isEnabled = true;
 
     public event Action MovedToAnotherShelf;
 
@@ -37,13 +38,25 @@ public class Item : MonoBehaviour, IMoveable
         transform.position = GetMouseWorldPosition() + _offset;
     }
 
+    private void Update()
+    {
+        if (Time.deltaTime == 0)
+        {
+            _collider.enabled = false;
+        }
+        else if (Time.deltaTime != 0 && _isEnabled)
+        {
+            _collider.enabled = true;
+        }
+    }
+
     private void OnMouseUp()
     {
         Collider2D[] collider1 = Physics2D.OverlapBoxAll(transform.position, Vector2.one, 0);
 
         foreach (var collider in collider1)
         {
-            if (collider.gameObject.TryGetComponent(out Shelf shelf))
+            if (collider.gameObject.TryGetComponent(out Platform shelf))
             {
                 Place place;
 
@@ -86,6 +99,7 @@ public class Item : MonoBehaviour, IMoveable
 
     public void Enable()
     {
+        _isEnabled = true;
         Color color = _spriteRenderer.color;
         _collider.enabled = true;
 
@@ -101,6 +115,7 @@ public class Item : MonoBehaviour, IMoveable
 
     public void Disable()
     {
+        _isEnabled = false;
         Color color = _spriteRenderer.color;
         _collider.enabled = false;
 

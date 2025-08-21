@@ -14,7 +14,7 @@ public class PointCounter : MonoBehaviour
     {
         _points += _pointsMultiplier.GetPoints(_pointsPerCombo);
 
-        _pointsMultiplier.AddPoints(_pointsMultiplier.GetPoints(_pointsPerCombo));
+        _pointsMultiplier.AddMultiplier();
 
         PointsAdded?.Invoke(_points);
     }

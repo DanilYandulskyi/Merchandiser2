@@ -1,0 +1,254 @@
+fileFormatVersion: 2
+guid: d8968f5cb8b2f67459c81a178202577c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8203543353998167675
+    second: Explosion_10 1_0
+  - first:
+      213: -5063401468228695291
+    second: Explosion_10 1_1
+  - first:
+      213: 1532272068740653095
+    second: Explosion_10 1_2
+  - first:
+      213: -2917600607168691935
+    second: Explosion_10 1_3
+  - first:
+      213: -204257055272680508
+    second: Explosion_10 1_4
+  - first:
+      213: -2392720757233774353
+    second: Explosion_10 1_5
+  - first:
+      213: -5817282798521270789
+    second: Explosion_10 1_6
+  - first:
+      213: -4888281133046620575
+    second: Explosion_10 1_7
+  - first:
+      213: 7539582675071128717
+    second: Explosion_10 1_8
+  - first:
+      213: 8827855354379210574
+    second: Explosion_10 1_9
+  - first:
+      213: -6054121526012929317
+    second: Explosion_10 1_10
+  - first:
+      213: 3538287198109914397
+    second: Explosion_10 1_11
+  - first:
+      213: 4898739725680341526
+    second: Explosion_10 1_12
+  - first:
+      213: -2966064268987253462
+    second: Explosion_10 1_13
+  - first:
+      213: -7214000817240458429
+    second: Explosion_10 1_14
+  - first:
+      213: -3463967295974611775
+    second: Explosion_10 1_15
+  - first:
+      213: 3779201420380683677
+    second: Explosion_10 1_16
+  - first:
+      213: -2467086697028071432
+    second: Explosion_10 1_17
+  - first:
+      213: -6993653619617338460
+    second: Explosion_10 1_18
+  - first:
+      213: 5088946277972349258
+    second: Explosion_10 1_19
+  - first:
+      213: 8498398752357638982
+    second: Explosion_10 1_20
+  - first:
+      213: 5280479538241776310
+    second: Explosion_10 1_21
+  - first:
+      213: -140760697979633394
+    second: Explosion_10 1_22
+  - first:
+      213: 4796339597292210980
+    second: Explosion_10 1_23
+  - first:
+      213: -2282893745095415284
+    second: Explosion_10 1_24
+  - first:
+      213: 7365836918422221109
+    second: Explosion_10 1_25
+  - first:
+      213: -6341186969783381484
+    second: Explosion_10 1_26
+  - first:
+      213: 5896411095835766785
+    second: Explosion_10 1_27
+  - first:
+      213: -88185136732929756
+    second: Explosion_10 1_28
+  - first:
+      213: 8709389821635472909
+    second: Explosion_10 1_29
+  - first:
+      213: -3931352533442627357
+    second: Explosion_10 1_30
+  - first:
+      213: -2331485077888163759
+    second: Explosion_10 1_31
+  - first:
+      213: 6823267629840933887
+    second: Explosion_10 1_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Explosion_10 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 550
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ec39a5737d8d170800000000000000
+      internalID: 8203543353998167675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 600fe58eb6381674990eb80304fb5687
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":550.0,"y":550.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Explosion_10 1_0: 8203543353998167675
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

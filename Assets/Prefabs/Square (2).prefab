@@ -168,7 +168,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c390ea71d08cf614790f73e0a0b2c0ed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _speed: 2
+  _speed: 3
 --- !u!114 &7706638207177998815
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -181,7 +181,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5c52b292ed654e449a1b10837f15e2c9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _particleSystem: {fileID: 0}
 --- !u!95 &7351102545676079483
 Animator:
   serializedVersion: 7

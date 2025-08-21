@@ -5,8 +5,6 @@ using System.Collections;
 
 public class ItemDestroyer : MonoBehaviour
 {
-    [SerializeField] private ParticleSystem _particleSystem;
-
     public event Action DestroyingFinished;
 
     public void DestroyGoods(List<Item> goods)
@@ -27,8 +25,6 @@ public class ItemDestroyer : MonoBehaviour
         {
             Destroy(good.gameObject);
         }
-
-        _particleSystem.Play();
 
         DestroyingFinished?.Invoke();
     }

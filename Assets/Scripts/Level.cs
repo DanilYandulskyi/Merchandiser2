@@ -6,7 +6,7 @@ public class Level : MonoBehaviour
 {
     private const string SpawnTrigger = "Spawn";
 
-    [SerializeField] private List<Shelf> _shelfs;
+    [SerializeField] private List<Platform> _shelfs;
     [SerializeField] private List<Item> _goods;
     [SerializeField] private Image _levelCompleteImage;
     [SerializeField] private Image _levelFailedImage;

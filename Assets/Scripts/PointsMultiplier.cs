@@ -6,7 +6,6 @@ public class PointsMultiplier : MonoBehaviour
     [SerializeField] private float _points = 0;
     [SerializeField] private int _multiplierIncrementThreshold = 10;
     [SerializeField] private float _pointsDecrementRate = 1f;
-    [SerializeField] private float _addingPointsDecrementRate = 0.2f;
 
     private int _multiplier = 1;
 
@@ -18,27 +17,12 @@ public class PointsMultiplier : MonoBehaviour
         StartCoroutine(DecreasePointsContinuously());
     }
 
-    private void Update()
+    public void AddMultiplier()
     {
-        CheckMultiplier();
-    }
+        _multiplier += 1;
+        _points = _multiplierIncrementThreshold - 0.1f;
 
-    public void AddPoints(int points)
-    {
-        _points += points * _multiplier;
-
-        CheckMultiplier();
         _ui.IncreaseBar(_points, _multiplierIncrementThreshold, _multiplier);
-    }
-
-    private void CheckMultiplier()
-    {
-        if ((_points / _multiplierIncrementThreshold) >= 1)
-        {
-            _multiplier++;
-            _multiplierIncrementThreshold += 10;
-            _pointsDecrementRate += _addingPointsDecrementRate;
-        }
     }
 
     private IEnumerator DecreasePointsContinuously()
