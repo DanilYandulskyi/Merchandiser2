@@ -1,60 +1,62 @@
 using UnityEngine;
 using System;
-using System.Collections;
 
-public class Place : MonoBehaviour
+public class Place : MonoBehaviour, InteractableWithHint
 {
-    [SerializeField] private Item _good;
+    [SerializeField] private Good _flower;
     [SerializeField] private bool _isFull;
+    [SerializeField] private FlowerType _flowerType;
 
     public event Action<Place> RemovedGood;
 
-    public string GoodName => _good.Name;
-
     public bool IsFull => _isFull;
-    public bool HasGood => _good != null;
+    public bool HasGood => _flower != null;
+
+    public FlowerType FlowersType => _flowerType;
+
+    public Transform Transform => transform;
 
     private void Awake()
     {
-        if (_good != null)
+        if (_flower != null)
         {
-            SetGood(_good);
-            _good.MovedToAnotherShelf += RemoveGood;
+            SetGood(_flower);
+            _flower.MovedToAnotherShelf += RemoveGood;
         }
     }
 
-    public Item GetGood()
+    public Good GetGood()
     {
-        return _good;
+        return _flower;
     }
 
-    public void SetGood(Item good)
+    public void SetGood(Good good)
     {
-        if (_good == null || good == _good)
+        if (_flower == null || good == _flower)
         {
             _isFull = true;
-            _good = good;
-            _good.transform.position = transform.position;
-            _good.SetPosition();
+            _flower = good;
+            _flower.transform.position = transform.position;
+            _flower.SetPosition();
         }
     }
 
     public void RemoveGood()
     {
-        if (_good != null)
+        if (_flower != null)
         {
-            _good.MovedToAnotherShelf -= RemoveGood;
+            _flower.MovedToAnotherShelf -= RemoveGood;
             _isFull = false;
-            _good = null;
+            _flower = null;
             RemovedGood?.Invoke(this);
         }
     }
 
     private void OnDestroy()
     {
-        if (_good != null)
+        if (_flower != null)
         {
-            _good.MovedToAnotherShelf -= RemoveGood;
+            _flower.MovedToAnotherShelf -= RemoveGood;
         }
     }
 }

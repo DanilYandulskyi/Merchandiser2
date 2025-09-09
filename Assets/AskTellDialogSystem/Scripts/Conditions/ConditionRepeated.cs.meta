@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 2fbb6c08bb299ed4fa3579c466a0a361
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Scripts/Conditions/ConditionRepeated.cs
+  uploadId: 456088

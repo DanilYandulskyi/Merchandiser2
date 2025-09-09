@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ad642d06f986bc44c9b543e7630fd08b
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Scripts/CancelButton.cs
+  uploadId: 456088

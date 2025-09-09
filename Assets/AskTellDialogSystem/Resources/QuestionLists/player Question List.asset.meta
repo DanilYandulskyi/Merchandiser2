@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2b70b64535964b3489951a2b4b99b8ff
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/QuestionLists/player Question List.asset
+  uploadId: 456088

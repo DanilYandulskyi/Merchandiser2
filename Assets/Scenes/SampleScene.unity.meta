@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: cec34e66617c4124b80f7c52a23cc7f6
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 156749
+  packageName: Interactive Comic Maker
+  packageVersion: 1.3
+  assetPath: Assets/Scenes/SampleScene.unity
+  uploadId: 408750

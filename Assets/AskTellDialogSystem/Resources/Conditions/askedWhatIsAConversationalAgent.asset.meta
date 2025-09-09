@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 10c25789826e3f940b314e7b8f81d55e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/Conditions/askedWhatIsAConversationalAgent.asset
+  uploadId: 456088

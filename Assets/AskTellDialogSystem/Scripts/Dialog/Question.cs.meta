@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 1c5bf92449cff3c4aa3c6b91ac984419
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Scripts/Dialog/Question.cs
+  uploadId: 456088

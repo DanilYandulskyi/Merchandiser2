@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0d56c784913c7d842b1fe7511c30ba77
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/Conditions/askedWhat'sAWormdo.asset
+  uploadId: 456088

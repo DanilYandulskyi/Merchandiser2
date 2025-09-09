@@ -16,9 +16,11 @@ namespace YG.EditorScr
         {
             EditorApplication.delayCall += () =>
             {
-                if (PluginPrefs.GetInt(InfoYG.FIRST_STARTUP_KEY, 0) == 1)
+                if (PlayerPrefs.GetInt(InfoYG.FIRST_STARTUP_KEY, 0) == 1)
                 {
-                    PluginPrefs.SetInt(InfoYG.FIRST_STARTUP_KEY, 2);
+                    PlayerPrefs.SetInt(InfoYG.FIRST_STARTUP_KEY, 2);
+                    PlayerPrefs.Save();
+
                     ShowWindow();
                 }
             };

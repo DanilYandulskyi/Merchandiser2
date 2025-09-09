@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a432092557baa5641bcebf0152469605
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/Conditions/notAskedWhatAreQuestions.asset
+  uploadId: 456088

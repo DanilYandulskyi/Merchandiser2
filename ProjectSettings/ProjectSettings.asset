@@ -12,7 +12,7 @@ PlayerSettings:
   targetDevice: 2
   useOnDemandResources: 0
   accelerometerFrequency: 60
-  companyName: DefaultCompany
+  companyName: Kymus
   productName: Merchandiser
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
@@ -628,7 +628,7 @@ PlayerSettings:
     ReservedCFE: UNITY_POST_PROCESSING_STACK_V2
     Standalone: PLUGIN_YG_2;TMP_YG2;RU_YG2;UNITY_POST_PROCESSING_STACK_V2;YandexGamesPlatform_yg
     VisionOS: UNITY_POST_PROCESSING_STACK_V2
-    WebGL: PLUGIN_YG_2;TMP_YG2;UNITY_POST_PROCESSING_STACK_V2;YandexGamesPlatform_yg
+    WebGL: PLUGIN_YG_2;TMP_YG2;UNITY_POST_PROCESSING_STACK_V2;RU_YG2;YandexGamesPlatform_yg
     Windows Store Apps: PLUGIN_YG_2;TMP_YG2;YandexGamesPlatform_yg
     XboxOne: PLUGIN_YG_2;TMP_YG2;UNITY_POST_PROCESSING_STACK_V2;YandexGamesPlatform_yg
     iPhone: PLUGIN_YG_2;TMP_YG2;YandexGamesPlatform_yg
@@ -653,7 +653,7 @@ PlayerSettings:
     ReservedCFE: 1
     Standalone: 4
     VisionOS: 1
-    WebGL: 1
+    WebGL: 4
     Windows Store Apps: 1
     XboxOne: 1
     iPhone: 1

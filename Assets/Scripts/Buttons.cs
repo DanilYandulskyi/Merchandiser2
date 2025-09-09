@@ -1,6 +1,5 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using YG;
 
 public class Buttons : MonoBehaviour
 {
@@ -10,13 +9,6 @@ public class Buttons : MonoBehaviour
     public void PlayLevel(int levelIndex)
     {
         SceneManager.LoadScene(levelIndex);
-    }
-
-    public void QuitGame()
-    {
-        YG2.GameplayStop();
-
-        Debug.Log("Игра завершена");
     }
 
     public void ToogleGame()

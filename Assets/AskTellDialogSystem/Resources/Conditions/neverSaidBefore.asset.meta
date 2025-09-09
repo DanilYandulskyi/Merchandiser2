@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 311a5abd21862b042b36bf4f2888b197
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/Conditions/neverSaidBefore.asset
+  uploadId: 456088

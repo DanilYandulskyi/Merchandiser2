@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b6b87726dd643de41b7b4a4016601e85
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/ReplyLists/Victoria.asset
+  uploadId: 456088

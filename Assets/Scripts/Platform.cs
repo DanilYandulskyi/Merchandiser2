@@ -1,18 +1,20 @@
 using UnityEngine;
 using System.Collections.Generic;
 
-[RequireComponent(typeof(ItemDestroyer))]
+[RequireComponent(typeof(GoodDestroyer))]
 public class Platform : MonoBehaviour
 {
     [SerializeField] private List<Place> _frontPlaces = new List<Place>();
     [SerializeField] private List<Place> _backPlaces = new List<Place>();
 
-    [SerializeField] private ItemDestroyer _itemDestroyer;
-    [SerializeField] private ExplosionAnimator _expolisionAnimation;
+    [SerializeField] private GoodDestroyer _itemDestroyer;
+    [SerializeField] private ParticlePlayer _particles;
 
-    private Dictionary<Place, Item> _backItemsDictionary = new Dictionary<Place, Item>();
+    private Dictionary<Place, Good> _backItemsDictionary = new Dictionary<Place, Good>();
 
     private bool _isSwitchingLines = false;
+
+    public IReadOnlyList<Place> FrontPlaces => _frontPlaces;
 
     public void Initialize()
     {
@@ -20,8 +22,8 @@ public class Platform : MonoBehaviour
 
         DisableBackGoods();
 
-        _itemDestroyer = GetComponent<ItemDestroyer>();
-        _itemDestroyer.DestroyingFinished += _expolisionAnimation.PlayAnimation;
+        _itemDestroyer = GetComponent<GoodDestroyer>();
+        //_itemDestroyer.DestroyingFinished += _particles.PlayParticles;
 
         foreach (var place in _frontPlaces)
         {
@@ -32,15 +34,23 @@ public class Platform : MonoBehaviour
         _itemDestroyer.DestroyingFinished += SwitchLines;
     }
 
-    private void SetGoodsToPlaces(List<Place> places, Dictionary<Place, Item> goodsDictionary)
+    public bool HasBackItems()
+    {
+        foreach (var place in _backPlaces)
+        {
+            if (place.HasGood)
+                return true;
+        }
+        return false;
+    }
+
+    private void SetGoodsToPlaces(List<Place> places, Dictionary<Place, Good> goodsDictionary)
     {
         foreach (var place in places)
         {
             if (place.HasGood == true)
             {
-                Item good = place.GetGood();
-
-                good.SetLayerOrder(-1);
+                Good good = place.GetGood();
 
                 if (goodsDictionary.ContainsKey(place) == false)
                 {
@@ -61,7 +71,12 @@ public class Platform : MonoBehaviour
         }
     }
 
-    public bool TryAdd(Item good, out Place place)
+    public bool AbleToAdd(Place place, Good good)
+    {
+        return TryGetPlace(out place) == true && IsGoodOnFrontLine(good) == false;
+    }
+
+    public bool TryAdd(Good good, Place place)
     {
         if (TryGetPlace(out place) == true && IsGoodOnFrontLine(good) == false)
         {
@@ -76,11 +91,25 @@ public class Platform : MonoBehaviour
             return true;
         }
 
+        return false;
+    }
+
+    public bool TryGetPlace(out Place place)
+    {
+        foreach (var placeCandidate in _frontPlaces)
+        {
+            if (placeCandidate.IsFull == false)
+            {
+                place = placeCandidate;
+                return true;
+            }
+        }
+
         place = null;
         return false;
     }
 
-    private bool IsGoodOnFrontLine(Item good)
+    private bool IsGoodOnFrontLine(Good good)
     {
         foreach (var place in _frontPlaces)
         {
@@ -109,7 +138,7 @@ public class Platform : MonoBehaviour
         if (_frontPlaces.Count == 0)
             return;
 
-        Item firstGood = _frontPlaces[0].HasGood == true ? _frontPlaces[0].GetGood() : null;
+        Good firstGood = _frontPlaces[0].HasGood == true ? _frontPlaces[0].GetGood() : null;
 
         if (firstGood == null)
             return;
@@ -118,13 +147,13 @@ public class Platform : MonoBehaviour
 
         foreach (var place in _frontPlaces)
         {
-            if (place.HasGood == false || place.GetGood().Name != goodName)
+            if (place.HasGood == false || place.GetGood().Name.ToLower() != goodName.ToLower())
             {
                 return;
             }
         }
 
-        List<Item> goods = new List<Item>();
+        List<Good> goods = new List<Good>();
 
         foreach (var place in _frontPlaces)
         {
@@ -147,12 +176,14 @@ public class Platform : MonoBehaviour
 
             if (_backItemsDictionary.ContainsKey(backPlace) == true)
             {
-                Item backGood = _backItemsDictionary[backPlace];
+                Good backGood = _backItemsDictionary[backPlace];
                 backGood.Enable();
                 backPlace.RemoveGood();
+                TryGetPlace(out Place frontPlace);
 
-                if (TryAdd(backGood, out Place frontPlace) == true)
+                if (TryGetPlace(out frontPlace))
                 {
+                    TryAdd(backGood, frontPlace);
                     backGood.MovedToAnotherShelf += frontPlace.RemoveGood;
                 }
             }
@@ -162,20 +193,6 @@ public class Platform : MonoBehaviour
         _isSwitchingLines = false;
     }
 
-    private bool TryGetPlace(out Place place)
-    {
-        foreach (var placeCandidate in _frontPlaces)
-        {
-            if (placeCandidate.IsFull == false)
-            {
-                place = placeCandidate;
-                return true;
-            }
-        }
-
-        place = null;
-        return false;
-    }
 
     private void OnFrontPlaceRemovedGood(Place place)
     {
@@ -188,11 +205,27 @@ public class Platform : MonoBehaviour
         }
     }
 
-    private bool AreAllFrontPlacesEmpty()
+    public int CountGoodsOfType(string name)
+    {
+        int count = 0;
+
+        foreach (var place in _frontPlaces) 
+        {
+            if (place.IsFull && place.GetGood().Name == name)
+            {
+                count++;
+            }
+        }
+
+        return count;
+    }
+
+
+    public bool AreAllFrontPlacesEmpty()
     {
         foreach (var place in _frontPlaces)
         {
-            if (place.HasGood == true)
+            if (place.IsFull == true)
             {
                 return false;
             }

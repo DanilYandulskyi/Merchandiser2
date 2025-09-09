@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: dea1b91e52004f048b2947d01cf13b51
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/Resources/StatementLists/player Statement
+    List.asset
+  uploadId: 456088

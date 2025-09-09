@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 863c1a94cc6271d4983bd1bf46a4477c
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 174554
+  packageName: Ask Tell Dynamic Dialog
+  packageVersion: 2.0
+  assetPath: Assets/AskTellDialogSystem/DialogCreationTool/DialogCreationTool.unity
+  uploadId: 456088
